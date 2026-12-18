@@ -42,7 +42,7 @@ h1.title{font-weight:400;font-size:76px;letter-spacing:-.01em;line-height:1.1;ma
 
 /* agenda */
 .agenda{margin-top:76px;border-top:2px solid var(--line)}
-.agenda .row{display:grid;grid-template-columns:110px 540px 1fr;align-items:center;height:126px;border-bottom:2px solid var(--line)}
+.agenda .row{display:grid;grid-template-columns:110px 680px 1fr;align-items:center;height:126px;border-bottom:2px solid var(--line)}
 .agenda .n{font-family:'DM Mono',monospace;font-size:21px;color:var(--blue)}
 .agenda .n.o{color:var(--orange)}
 .agenda .l{font-size:35px}
@@ -140,6 +140,46 @@ table.t td.hl{color:var(--blue);font-weight:700}
 .seat .n{font-size:24px;color:var(--body);margin-top:14px;line-height:1.5}
 .seat.w .n{color:var(--ink)}
 
+
+/* schedules */
+.sched{margin-top:34px}
+.course{display:grid;grid-template-columns:330px 1fr;column-gap:28px;margin-bottom:16px}
+.course .cn{padding-top:4px}
+.course .cn .name{font-size:28px;line-height:1.15}
+.course .cn .for{font-size:18px;color:var(--blue);margin-top:6px;line-height:1.35}
+.course .cn .new{display:inline-block;margin-left:10px;vertical-align:4px;font-family:'DM Mono',monospace;font-size:16px;color:#fff;background:var(--blue);padding:3px 12px;border-radius:30px;letter-spacing:.05em}
+.coh{display:grid;grid-template-columns:190px 130px 1fr 400px;align-items:center;column-gap:20px;background:var(--pale);border-radius:12px;padding:10px 22px;margin-bottom:8px;min-height:66px}
+.coh .dt{font-size:24px;font-weight:500}
+.coh .dy{font-size:20px;color:var(--body)}
+.coh .tm{font-size:19px;color:var(--body);line-height:1.4;font-variant-numeric:tabular-nums;white-space:nowrap}
+.coh .tm b{font-family:'DM Mono',monospace;font-weight:400;color:var(--blue);font-size:16px;letter-spacing:.04em;display:inline-block;width:100px}
+.coh .in{font-size:19px;line-height:1.3}
+.coh .in a{color:var(--ink);text-decoration:none;border-bottom:1.5px solid #AFC2F5;font-weight:500}
+.coh .in span{color:var(--muted)}
+.coh .tags{margin-top:4px}
+.tg{display:inline-block;font-family:'DM Mono',monospace;font-size:14px;letter-spacing:.05em;border-radius:30px;padding:3px 12px;margin-right:6px}
+.coh .in .tg.late{background:#FFE7CC;color:#A4500A}
+.coh .in .tg.bk{background:var(--blue);color:#fff}
+.coh.past{background:#fff;border:2px dashed #C9D3EE}
+.foot a{color:var(--blue)}
+/* productcon */
+.pc-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:40px}
+.fact{background:var(--pale);border-radius:14px;padding:26px 32px}
+.fact .k,.pc-head .k{font-family:'DM Mono',monospace;color:var(--blue);font-size:19px;letter-spacing:.06em}
+.fact .v{font-size:52px;color:var(--blue);margin-top:10px;line-height:1.05}
+.fact .s{font-size:22px;color:var(--body);margin-top:8px}
+.pc-head{display:flex;justify-content:space-between;align-items:baseline;margin-top:36px;padding-bottom:12px;border-bottom:2px solid var(--line)}
+.pc-head a{font-size:19px;color:var(--blue);font-family:'DM Mono',monospace}
+.speakers{display:grid;grid-template-columns:repeat(4,1fr);gap:16px 28px;margin-top:20px}
+.spk{display:flex;align-items:center;gap:18px;padding:10px 0}
+.spk .av{flex:none;width:84px;height:84px;border-radius:18px;background:#fff;box-shadow:0 2px 10px rgba(44,91,230,.12);display:flex;align-items:center;justify-content:center;padding:12px;overflow:hidden}
+.spk .av img{max-width:100%;max-height:100%;display:block}
+.spk .av .lt{font-size:13px;font-weight:600;line-height:1.1;text-align:center;color:var(--ink)}
+.spk .nm{font-size:23px;font-weight:500;line-height:1.2}
+.spk .rl{font-size:19px;color:var(--body);line-height:1.3;margin-top:2px}
+.pc-note{position:absolute;left:128px;right:128px;bottom:70px;background:var(--blue);color:#fff;border-radius:14px;padding:22px 34px;font-size:27px}
+.pc-note b{font-weight:600}
+
 /* nav */
 #nav{position:fixed;right:18px;bottom:14px;display:flex;gap:8px;align-items:center;font:13px 'DM Mono',monospace;color:#c9cfe2;z-index:5;opacity:.35;transition:opacity .2s}
 #nav:hover{opacity:1}
@@ -172,28 +212,17 @@ table.t td.hl{color:var(--blue);font-weight:700}
   <span class="eyebrow">- Agenda -</span>
   <h1 class="title">2026 Review &amp; 2027 Outlook</h1>
   <div class="agenda">
-    <div class="row"><span class="n">01</span><span class="l">Your year so far</span><span class="d">Results, and the courses behind each goal</span></div>
-    <div class="row"><span class="n">02</span><span class="l">Learner feedback</span><span class="d">Who is leading, in their own words</span></div>
-    <div class="row"><span class="n">03</span><span class="l">Usage and next steps</span><span class="d">Who has taken what, and the plan to Feb 26, 2027</span></div>
-    <div class="row"><span class="n o">04</span><span class="l">2027: renewal and growth</span><span class="d">Your 2027 priorities, options and next steps</span></div>
+    <div class="row"><span class="n">01</span><span class="l">Your Year So Far</span><span class="d">Adoption, satisfaction and courses completed</span></div>
+    <div class="row"><span class="n">02</span><span class="l">Learner Feedback</span><span class="d">Your Champions, in their own words</span></div>
+    <div class="row"><span class="n">03</span><span class="l">Usage &amp; Q1 2027 Schedules</span><span class="d">Who has taken what, and the next course for each learner</span></div>
+    <div class="row"><span class="n o">04</span><span class="l">ProductCon London &amp; 2027 Renewal</span><span class="d">Free tickets, 2027 pricing and room to grow, by Feb. 19th</span></div>
   </div>
-</section>
-
-<!-- 3 · Goals -->
-<section class="slide">
-  <span class="eyebrow">- 01 · Your year so far -</span>
-  <h1 class="title">Your goals, one learning path</h1>
-  <div class="goal-head"><span>YOUR GOAL</span><span>COURSES IN PATH ORDER</span></div>
-  <div class="goal"><div class="g">AI foundations across the product team</div><div class="c">Step 1 for everyone: AI Product Management (13)</div></div>
-  <div class="goal"><div class="g">Build and evaluate with AI</div><div class="c">Vibe Coding (3) → Claude Code for PMs (3)<br>→ AI Evals (3) → Agentic Workflows &amp; Loops (6)</div></div>
-  <div class="goal"><div class="g">Leaders: strategy, planning and what execs expect</div><div class="c">Product Leadership (3) → AI Product Strategy for Leaders (2)<br>For people leaders</div></div>
-  <div class="foot">About one course every two months · Numbers in brackets: learners who completed each course</div>
 </section>
 
 <!-- 4 · Stats -->
 <section class="slide">
   <span class="eyebrow">- 01 · Your year so far -</span>
-  <h1 class="title">Your membership, 9 months in</h1>
+  <h1 class="title">Your Membership, 9 Months In</h1>
   <div class="stats">
     <div class="stat"><div class="k">ADOPTION</div><div class="v">84%</div><div class="s">of seats active</div><div class="t">16 of 19 seats completed a course</div></div>
     <div class="stat"><div class="k">SATISFACTION</div><div class="v">86%</div><div class="s">average rating</div><div class="t">4.28/5 across 25 responses</div></div>
@@ -205,7 +234,7 @@ table.t td.hl{color:var(--blue);font-weight:700}
 <!-- 5 · Feedback -->
 <section class="slide">
   <span class="eyebrow">- 02 · Learner feedback -</span>
-  <h1 class="title">Learner feedback and Champions</h1>
+  <h1 class="title">Learner Feedback &amp; Champions</h1>
   <p class="lead">In their own words:</p>
   <div class="quotes">
     <div class="quote"><div class="h"><span class="name">Agnes Kovacs</span><span class="pill">5 courses</span></div><q>The prompt chain and impact on clear improvement on product</q></div>
@@ -216,7 +245,7 @@ table.t td.hl{color:var(--blue);font-weight:700}
 <!-- 6 · 2+ courses -->
 <section class="slide">
   <div class="thead-row">
-    <div><span class="eyebrow">- 03 · Usage &amp; next steps -</span><h1 class="title">9 learners have taken 2+ courses</h1></div>
+    <div><span class="eyebrow">- 03 · Usage &amp; Q1 schedules -</span><h1 class="title">9 Learners Have Taken 2+ Courses</h1></div>
     <div class="legend"><span class="ck">✓</span> completed &nbsp; ○ in progress or booked<br>Green: 2+ courses</div>
   </div>
   <table class="t" id="t1"></table>
@@ -225,16 +254,47 @@ table.t td.hl{color:var(--blue);font-weight:700}
 <!-- 7 · Next step -->
 <section class="slide">
   <div class="thead-row">
-    <div><span class="eyebrow">- 03 · Usage &amp; next steps -</span><h1 class="title">10 seats ready for their next step</h1></div>
+    <div><span class="eyebrow">- 03 · Usage &amp; Q1 schedules -</span><h1 class="title">10 Seats Ready for Their Next Step</h1></div>
     <div class="legend"><span class="ck">✓</span> completed<br>Yellow: 1 course · Red: not started · Grey: open seat</div>
   </div>
   <table class="t" id="t2"></table>
 </section>
 
+<!-- Q1 schedules -->
+<section class="slide"><span class="eyebrow">- 03 · Q1 2027 schedules -</span>
+  <h1 class="title">Q1 2027: AI Foundations</h1>
+  <div class="sched" data-group="0"></div>
+  <div class="foot">Most memberships end Feb 26 · Cohorts marked “after Feb 26” need a 2027 seat · <a href="https://productschool.com/courses#start-dates" target="_blank" rel="noopener">Full Q1 schedule</a></div>
+</section>
+<section class="slide"><span class="eyebrow">- 03 · Q1 2027 schedules -</span>
+  <h1 class="title">Q1 2027: Build &amp; Evaluate with AI</h1>
+  <div class="sched" data-group="1"></div>
+  <div class="foot">Saturday cohorts include a 30 min break, great for networking · <a href="https://productschool.com/courses#start-dates" target="_blank" rel="noopener">Full Q1 schedule</a></div>
+</section>
+<section class="slide"><span class="eyebrow">- 03 · Q1 2027 schedules -</span>
+  <h1 class="title">Q1 2027: Strategy &amp; Leadership</h1>
+  <div class="sched" data-group="2"></div>
+  <div class="foot">Most memberships end Feb 26 · Cohorts marked “after Feb 26” need a 2027 seat · <a href="https://productschool.com/courses#start-dates" target="_blank" rel="noopener">Full Q1 schedule</a></div>
+</section>
+
+<!-- ProductCon London -->
+<section class="slide pc">
+  <span class="eyebrow">- 04 · ProductCon &amp; 2027 renewal -</span>
+  <h1 class="title" style="font-size:59px;white-space:nowrap;letter-spacing:-.015em">ProductCon London: The AI Conference for Product Leaders</h1>
+  <div class="pc-facts">
+    <div class="fact"><div class="k">DATES</div><div class="v">Feb 22 + 23</div><div class="s">Mon: workshops · Tue: conference</div></div>
+    <div class="fact"><div class="k">VENUE</div><div class="v">Barbican Centre</div><div class="s">Silk St, London EC2Y 8DS</div></div>
+    <div class="fact"><div class="k">ATTENDEES</div><div class="v">2,000+</div><div class="s">product leaders in person, 10,000+ online</div></div>
+  </div>
+  <div class="pc-head"><span class="k">SPEAKERS</span><a href="https://productschool.com/productcon/london-2027" target="_blank" rel="noopener">productschool.com/productcon/london-2027</a></div>
+  <div class="speakers" id="speakers"></div>
+  <div class="pc-note">Renew before Feb 19: <b>free 2-day tickets for all participants, plus VIP tickets for Scott + Nico</b></div>
+</section>
+
 <!-- 8 · Pricing -->
 <section class="slide">
-  <span class="eyebrow">- 04 · Our proposal for 2027 -</span>
-  <h1 class="title">Renewing Unlimited Memberships</h1>
+  <span class="eyebrow">- 04 · ProductCon &amp; 2027 renewal -</span>
+  <h1 class="title">Renewing Memberships by Feb. 19th</h1>
   <div class="price-grid">
     <div class="card-l">
       <div class="k">WHAT YOU GET IN 2027</div>
@@ -246,21 +306,19 @@ table.t td.hl{color:var(--blue);font-weight:700}
         <li>1:1 coaching with our instructors</li>
       </ul>
       <div class="sum">
-        <div class="r"><span>List price: $4,999 per seat × 19</span><span class="x"><s>$94,981</s></span></div>
+        <div class="r"><span>MSRP: $4,999 per seat</span><span class="x"><s>$95,000</s></span></div>
         <div class="r y"><span>Your price: $3,999 per seat × 19</span><span class="x">$75,981</span></div>
       </div>
     </div>
     <div class="card-r">
       <div class="k">YOUR 2027 PRICE</div>
-      <div class="big">$75,981</div>
-      <div class="s">19 seats on one agreement</div>
-      <div class="save">You save $19,000 (20%)</div>
-      <div class="list">Unlimited Memberships are normally $4,999 each</div>
+      <div class="big">$3,999</div>
+      <div class="s" style="border-bottom:0">per participant</div>
     </div>
   </div>
   <div class="offer">
     <div class="k">RENEW BEFORE<br>FEB 19</div>
-    <div class="m"><b>Free 2-day tickets to ProductCon London on Feb 23</b> for everyone: all participants + leadership</div>
+    <div class="m"><b>Free 2-day tickets to ProductCon London (Feb. 23rd) for all participants</b>, plus VIP tickets for Scott + Nico</div>
   </div>
   <div class="terms">
     <div class="k">ROOM TO GROW</div>
@@ -268,46 +326,10 @@ table.t td.hl{color:var(--blue);font-weight:700}
   </div>
 </section>
 
-<!-- 9 · Next steps -->
-<section class="slide">
-  <span class="eyebrow">- 04 · Next steps -</span>
-  <h1 class="title">Next steps for current memberships</h1>
-  <ul class="steps">
-    <li><span class="n">01</span><span>Diligent to define what to do with 4 unused seats; Product School activates them right away</span></li>
-    <li><span class="n">02</span><span>Each learner books one more course to finish by Feb 26; Product School can send reminders</span></li>
-    <li><span class="n">03</span><span><a href="https://productschool.com/productcon/london-2027" target="_blank" rel="noopener">ProductCon London 2027</a>: we’d love all participants + Scott and Nico to join us in person on Tuesday, February 23rd. Renew before Feb 19 and all 2-day tickets are on us.</span></li>
-    <li><span class="n">04</span><span>Sign the 2027 renewal contract by Friday, Feb 19 to lock in $3,999 per seat and the free ProductCon London tickets<span class="tag">DUE FEB 19</span></span></li>
-    <li><span class="n">05</span><span>Share any other Diligent teams that want to join, so we can add their seats to the same agreement</span></li>
-  </ul>
-  <div class="tl">
-    <div class="k">KEY DATES</div>
-    <div class="bar">
-      <div class="p"><div class="dot"></div><div class="d">DEC 18, 2026</div><div class="e">Business review</div></div>
-      <div class="p hot"><div class="dot"></div><div class="d">FEB 19, 2027</div><div class="e">Renewal signed: free ProductCon tickets for everyone</div></div>
-      <div class="p"><div class="dot"></div><div class="d">FEB 23, 2027</div><div class="e">ProductCon London, together in person</div></div>
-      <div class="p"><div class="dot"></div><div class="d">FEB 26, 2027</div><div class="e">Current term ends; 2027 memberships start</div></div>
-    </div>
-  </div>
-</section>
-
 <!-- 10 · Thank you -->
 <section class="slide cover thanks">
   <div class="brand"><img src="data:image/png;base64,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" alt="Product School"><span>+ Diligent</span></div>
-  <h1>Thank you</h1>
-</section>
-
-<!-- 11 · Appendix -->
-<section class="slide">
-  <span class="eyebrow">- Appendix · Seats -</span>
-  <h1 class="title">Where the seats stand</h1>
-  <div class="seats">
-    <div class="seat"><div class="k">LEARNING CHAMPIONS</div><div class="p">47% of seats</div><div class="s b">2+ courses completed (9 of 19)</div>
-      <div class="n">Agnes Kovacs · David Szarvas · Jared Lewis · Andras Matyasi · Balazs Bonda · Kamilla Dajani · Noemi Erdelyi · Peter Gerencsér · Renata Bardos</div></div>
-    <div class="seat"><div class="k">READY FOR A NEXT COURSE</div><div class="p">32% of seats</div><div class="s b">1 course completed, nothing booked (6 of 19)</div>
-      <div class="n">Gergő Orendi · Spencer McGinnis · Tamas Kenez · Tamas Varga · Veronika Jonas · Vinit Mahale</div></div>
-    <div class="seat w"><div class="k">SEATS TO REALLOCATE OR START</div><div class="p">21% of seats</div><div class="s">To reallocate or start (4 of 19)</div>
-      <div class="n">Open seat: 1 (team member left; reallocate to a new hire)<br>Start: Laszlo Simon · Sovit Biswas · Maurice Schaaf (seat runs to Sep 8, 2027)</div></div>
-  </div>
+  <h1>Thank You</h1>
 </section>
 
 </div></div>
@@ -321,11 +343,11 @@ const T1=[
  ['green','David Szarvas','..✓.✓✓✓✓',5,'Feb 26, 2027','PA&E or PLC'],
  ['green','Jared Lewis','✓...✓..✓',3,'Feb 26, 2027','VCC or Claude'],
  ['green','Kamilla Dajani','✓✓○.....',3,'*Jun 10, 2027','AIPSL booked Jan 12'],
+ ['green','Balazs Bonda','.✓..✓...',2,'Feb 26, 2027','AIPSL or AIEC'],
  ['green','Renata Bardos','✓...✓...',2,'Feb 26, 2027','AIEC'],
  ['green','Andras Matyasi','✓...✓...',2,'Feb 26, 2027','AIEC'],
  ['green','Peter Gerencsér','✓....✓..',2,'Feb 26, 2027','AIEC'],
- ['green','Noemi Erdelyi','✓.....✓.',2,'Feb 26, 2027','AIEC'],
- ['green','Balazs Bonda','.✓..✓...',2,'Feb 26, 2027','AIPSL or AIEC']];
+ ['green','Noemi Erdelyi','✓.....✓.',2,'Feb 26, 2027','AIEC']];
 const T2=[
  ['yellow','Gergő Orendi','✓.......',1,'Feb 26, 2027','2nd course: AWL, VCC or AIEC'],
  ['yellow','Spencer McGinnis','✓.......',1,'Feb 26, 2027','2nd course: AWL, VCC or AIEC'],
@@ -351,6 +373,51 @@ function table(el,rows){
 }
 table(document.getElementById('t1'),T1);
 table(document.getElementById('t2'),T2);
+
+
+// Q1 2027 schedules (source: Q1 2027 Schedules for Diligent)
+const PL='https://productschool.com/product-leaders/';
+const SAT=['3:30–8:00pm','4:30–9:00pm',null];
+const GROUPS=[
+ [{n:'AI Product Management',f:'Step 1 for everyone · next for Tamas Kenez, Maurice Schaaf, Laszlo Simon, Sovit Biswas',c:[
+   ['Jan 9 – 23','Saturdays',SAT,'Debankur Naskar',PL+'Debankur-Naskar','Group PM, Apple'],
+   ['Jan 12 – 28','Tue & Thu',['4:00–6:00pm','5:00–7:00pm','9:30–11:30pm'],'Dejan Krstic',PL+'Dejan-Krstic','VP of Product, ex-Spotify'],
+   ['Jan 19 – Feb 4','Tue & Thu',['6:00–8:00pm','7:00–9:00pm',null],'Rohit Reddy',PL+'Rohit-Reddy','AI Product Lead, Meta'],
+   ['Feb 16 – Mar 4','Tue & Thu',['11:00am–1:00pm','12:00–2:00pm','4:30–6:30pm'],'Sandra Cuya',PL+'Sandra-Cuya','Product Lead, Uber','late'],
+   ['Mar 17 – Apr 2','Wed & Fri',[null,null,'7:30–9:30am'],'Debankur Naskar',PL+'Debankur-Naskar','Group PM, Apple','late']]}],
+ [{n:'Vibe Coding',f:'Next for Jared Lewis + 2nd-course learners',c:[
+   ['Jan 9 – 23','Saturdays',SAT,'Balint Csernik',PL+'Balint-Csernik','AI Product Lead, Robinhood, ex-Google'],
+   ['Feb 2 – 18','Tue & Thu',['10:00am–12:00pm','11:00am–1:00pm','3:30–5:30pm'],'Rohit Reddy',PL+'Rohit-Reddy','AI Product Lead, Meta']]},
+  {n:'AI Evals',f:'Next for Renata, Andras, Peter, Noemi, Balazs',c:[
+   ['Jan 19 – Feb 4','Tue & Thu',['6:00–8:00pm','7:00–9:00pm',null],'Jaswanthi Meganathan','https://www.linkedin.com/in/jaswanthi/','AI Product Leader, Oracle, ex-Amazon'],
+   ['Mar 24 – Apr 9','Wed & Fri',[null,null,'7:30–9:30am'],'Faran Najam','https://www.linkedin.com/in/fnajam/','AI Product Leader, Chime','late']]},
+  {n:'Agentic Workflows & Loops',f:'An option for 2nd-course learners',c:[
+   ['Jan 26 – Feb 11','Tue & Thu',[null,null,'7:30–9:30am'],'Faran Najam','https://www.linkedin.com/in/fnajam/','AI Product Leader, Chime']]},
+  {n:'Forward-Deployed Engineering',f:'After Claude Code for PMs',nw:1,c:[
+   ['Jan 23 – Feb 6','Saturdays',SAT,'Dejan Krstic',PL+'Dejan-Krstic','VP of Product, ex-Spotify']]}],
+ [{n:'Product Leadership',f:'Next for David Szarvas',c:[
+   ['Jan 25 – Feb 10','Mon & Wed',['6:00–8:00pm','7:00–9:00pm',null],'TBD',null,'']]},
+  {n:'AI Product Strategy for Leaders',f:'Next for Kamilla Dajani (booked) and Balazs Bonda',c:[
+   ['Jan 12 – 28','Tue & Thu',['6:00–8:00pm','7:00–9:00pm',null],'Ryan Alberts',PL+'Ryan-Alberts','Lead PM, Amazon','booked'],
+   ['Feb 6 – 20','Saturdays',SAT,'Adil Khan','https://www.linkedin.com/in/adilakhan/','Product Lead, Venmo, ex-GoDaddy · pending confirmation'],
+   ['Feb 22 – Mar 10','Mon & Wed',['10:00am–12:00pm','11:00am–1:00pm','3:30–5:30pm'],'TBD',null,'','late']]}]];
+const ZONES=['UK','BUDAPEST','INDIA'];
+document.querySelectorAll('.sched').forEach(el=>{
+  el.innerHTML=GROUPS[+el.dataset.group].map(co=>`<div class="course"><div class="cn"><div class="name">${co.n}${co.nw?'<span class="new">NEW</span>':''}</div><div class="for">${co.f}</div></div><div>`+
+   co.c.map(([d,days,tz,ins,url,role,tag])=>{
+     const times=tz.map((x,i)=>x?`<div><b>${ZONES[i]}</b>${x}</div>`:'').join('');
+     const who=url?`<a href="${url}" target="_blank" rel="noopener">${ins}</a>`:ins;
+     const tags=tag==='late'?'<div class="tags"><span class="tg late">ENDS AFTER FEB 26</span></div>':tag==='booked'?'<div class="tags"><span class="tg bk">KAMILLA BOOKED</span></div>':'';
+     return `<div class="coh"><div class="dt">${d}</div><div class="dy">${days}</div><div class="tm">${times}</div><div class="in">${who}${role?`<br><span>${role}</span>`:''}${tags}</div></div>`;
+   }).join('')+'</div></div>').join('');
+});
+// ProductCon London 2027 speakers (source: productschool.com/productcon/london-2027)
+const SPK=[['David Kaufman','Global Head of Product, TikTok'],['Penny Szeto','Head of AI Products, Amazon'],['Piero Sierra','Chief AI Officer, Skyscanner'],['Simon Cross','Head of Agent Product, Sierra'],
+ ['Liz Goulding','CPO, The Economist'],['Dane Molter','CPO, Navan'],['Nick Lisher','EVP of Product, Nextdoor'],['Carlos Gonzalez de Villaumbrosia','CEO, Product School']];
+const LOGOS={"TikTok": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzAwMDAwMCIgZD0iTTEyLjUyNS4wMmMxLjMxLS4wMiAyLjYxLS4wMSAzLjkxLS4wMmMuMDggMS41My42MyAzLjA5IDEuNzUgNC4xN2MxLjEyIDEuMTEgMi43IDEuNjIgNC4yNCAxLjc5djQuMDNjLTEuNDQtLjA1LTIuODktLjM1LTQuMi0uOTdjLS41Ny0uMjYtMS4xLS41OS0xLjYyLS45M2MtLjAxIDIuOTIuMDEgNS44NC0uMDIgOC43NWMtLjA4IDEuNC0uNTQgMi43OS0xLjM1IDMuOTRjLTEuMzEgMS45Mi0zLjU4IDMuMTctNS45MSAzLjIxYy0xLjQzLjA4LTIuODYtLjMxLTQuMDgtMS4wM2MtMi4wMi0xLjE5LTMuNDQtMy4zNy0zLjY1LTUuNzFjLS4wMi0uNS0uMDMtMS0uMDEtMS40OWMuMTgtMS45IDEuMTItMy43MiAyLjU4LTQuOTZjMS42Ni0xLjQ0IDMuOTgtMi4xMyA2LjE1LTEuNzJjLjAyIDEuNDgtLjA0IDIuOTYtLjA0IDQuNDRjLS45OS0uMzItMi4xNS0uMjMtMy4wMi4zN2MtLjYzLjQxLTEuMTEgMS4wNC0xLjM2IDEuNzVjLS4yMS41MS0uMTUgMS4wNy0uMTQgMS42MWMuMjQgMS42NCAxLjgyIDMuMDIgMy41IDIuODdjMS4xMi0uMDEgMi4xOS0uNjYgMi43Ny0xLjYxYy4xOS0uMzMuNC0uNjcuNDEtMS4wNmMuMS0xLjc5LjA2LTMuNTcuMDctNS4zNmMuMDEtNC4wMy0uMDEtOC4wNS4wMi0xMi4wNyIvPjwvc3ZnPg==", "Amazon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0ZGOTkwMCIgZD0iTS4wNDUgMTguMDJxLjEwNy0uMTc0LjM0OC0uMDIycTUuNDU1IDMuMTY1IDExLjg3IDMuMTY2cTQuMjc4LS4wMDEgOC40NDctMS41OTVsLjMxNS0uMTRjLjEzOC0uMDYuMjM0LS4xLjI5My0uMTNjLjIyNi0uMDg4LjM5LS4wNDYuNTI1LjEzYy4xMi4xNzQuMDkuMzM2LS4xMi40OGMtLjI1Ni4xOS0uNi40MS0xLjAwNi42NTRxLTEuODY3IDEuMTEzLTQuMTg1IDEuNzI2YTE3LjYgMTcuNiAwIDAgMS0xMC45NTEtLjU3N2ExNy45IDE3LjkgMCAwIDEtNS40My0zLjM1cS0uMTUtLjExMy0uMTUxLS4yMmMwLS4wNDcuMDIxLS4wOS4wNTEtLjEzem02LjU2NS02LjIxOHEwLTEuNTA3Ljc0My0yLjU3N2MuNDk1LS43MSAxLjE3LTEuMjUgMi4wNC0xLjYxNWMuNzk2LS4zMzUgMS43NTYtLjU3NSAyLjkxMi0uNzJjLjM5LS4wNDYgMS4wMzMtLjEwMyAxLjkyLS4xNzR2LS4zN2MwLS45My0uMTA1LTEuNTU4LS4zLTEuODc1Yy0uMzAyLS40My0uNzgtLjY1LTEuNDQtLjY1aC0uMTgyYy0uNDguMDQ2LS44OTYuMTk2LTEuMjQ2LjQ2Yy0uMzUuMjctLjU3NS42My0uNjc1IDEuMDk2Yy0uMDYuMy0uMjA2LjQ2NS0uNDM1LjUxbC0yLjUyLS4zMTVjLS4yNDgtLjA2LS4zNzItLjE4LS4zNzItLjM5YzAtLjA0Ni4wMDctLjA5LjAyMi0uMTVxLjM3Mi0xLjkzNSAxLjgyLTIuODhjLjk3Ni0uNjE2IDIuMS0uOTc1IDMuMzktMS4wNWguNTRjMS42NSAwIDIuOTU3LjQzNCAzLjg4OCAxLjI5Yy4xMzUuMTUuMjcuMy40MDUuNDhjLjEyLjE2NS4yMjQuMzE0LjI4My40NWMuMDc1LjEzNC4xNS4zMy4xOTUuNTdjLjA2LjI1NC4xMDUuNDIuMTM1LjUxYy4wMy4xMDQuMDYyLjMuMDc2LjYxNWMuMDEuMzEzLjAyLjQ5My4wMi41NTN2NS4yOGMwIC4zNzYuMDYuNzIuMTY1IDEuMDM2cS4xNTcuNDcxLjMxNS42NzRsLjUxLjY3NHEuMTM2LjIwNC4xMzYuMzZxMCAuMTgxLS4xOC4zMTRjLTEuMiAxLjA1LTEuODYgMS42Mi0xLjk2MyAxLjcxcS0uMjQ3LjIwMy0uNjMuMDQ1YTYgNiAwIDAgMS0uNTI2LS40OTZsLS4zMS0uMzQ3YTkgOSAwIDAgMS0uMzE3LS40MmwtLjMtLjQzNWMtLjgxLjg4Ni0xLjYwMyAxLjQ0LTIuNCAxLjY2NWMtLjQ5NC4xNS0xLjA5My4yMjctMS44My4yMjdjLTEuMTEgMC0yLjA0LS4zNDMtMi43Ni0xLjAzNGMtLjcyLS42OS0xLjA4LTEuNjY1LTEuMDgtMi45NGwtLjA1LS4wNzZ6bTMuNzUzLS40MzhxLS4wMDEuODQ4LjQyNSAxLjM2NGMuMjg1LjM0LjY3NS41MTIgMS4xNTUuNTEyYy4wNDUgMCAuMTA2LS4wMDcuMTk1LS4wMmMuMDktLjAxNi4xMzQtLjAyMy4xNjYtLjAyM2MuNjE0LS4xNiAxLjA4LS41NTMgMS40MjQtMS4xNzhjLjE2NS0uMjguMjg1LS41OC4zNi0uOTFjLjA5LS4zMi4xMi0uNTkuMTM1LS44Yy4wMTUtLjE5NS4wMTUtLjU0LjAxNS0xLjAwNXYtLjU0Yy0uODQgMC0xLjQ4NC4wNi0xLjkyLjE4Yy0xLjI3NS4zNi0xLjkyIDEuMTctMS45MiAyLjQzbC0uMDM1LS4wMnptOS4xNjIgNy4wMjdjLjAzLS4wNi4wNzUtLjExLjEzMi0uMTdxLjU0NC0uMzY1IDEuMDUtLjVhOCA4IDAgMCAxIDEuNjEyLS4yNGMuMTQtLjAxMi4yOCAwIC40MS4wM2MuNjUuMDYgMS4wNS4xNjggMS4xNzIuMzNjLjA2My4wOS4wOTkuMjI4LjA5OS4zOXYuMTVjMCAuNTEtLjE0OSAxLjExLS40MjQgMS44cS0uNDE4IDEuMDM0LTEuMTU2IDEuNjhxLS4xMS4wOS0uMTk3LjA5Yy0uMDMgMC0uMDYgMC0uMDktLjAxMmMtLjA5LS4wNDQtLjEwNy0uMTItLjA2NC0uMjRjLjU0LTEuMjYuODA2LTIuMTQzLjgwNi0yLjY0YzAtLjE1LS4wMy0uMjctLjA4Ny0uMzQ0Yy0uMTQ1LS4xNjYtLjU1LS4yNTctMS4yMjQtLjI1N3EtLjM2NCAwLS44Ny4wNDZjLS4zNjMuMDQ1LS43LjA5LTEgLjEzNXEtLjEzNCAwLS4xOC0uMDQ0Yy0uMDMtLjAzLS4wMzYtLjA0Ny0uMDItLjA3N2MwLS4wMTcuMDA2LS4wMy4wMi0uMDYzdi0uMDZ6Ii8+PC9zdmc+", "Nextdoor": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzhFRDUwMCIgZD0iTTE0LjY1IDkuOTk3YS4wNy4wNyAwIDAgMC0uMDcuMDY5djEuNDE1Yy0uMTIzLS4xNzctLjQyLS4zNy0uODA1LS4zN2MtLjc0NSAwLTEuMzE2LjY1OS0xLjMxNiAxLjQ0NWMwIC43ODcuNTcxIDEuNDQ3IDEuMzE2IDEuNDQ3Yy4zODYgMCAuNjgyLS4xOTQuODA2LS4zNzJ2LjIyMWMwIC4wNS4wNC4wOS4wOS4wOWguNjA3YS4wNy4wNyAwIDAgMCAuMDctLjA3di0zLjgwNmEuMDcuMDcgMCAwIDAtLjA3LS4wNjl6bS0zLjkxMy40MDRhLjA3LjA3IDAgMCAwLS4wNjkuMDdjMCAuNzc5LjA2NC43LS41MDQuN2EuMDkuMDkgMCAwIDAtLjA5LjA5di40ODZjMCAuMDUuMDQuMDg5LjA5LjA4OWguNTA0djEuMTM2YzAgLjY3Ni40NzYgMS4wMDMgMS4wNyAxLjAwM2MuMTgzIDAgLjMyLS4wMTcuNDM0LS4wNDZhLjA3LjA3IDAgMCAwIC4wNTItLjA2N3YtLjUyNmEuMDcuMDcgMCAwIDAtLjA4Ni0uMDY2YTEgMSAwIDAgMS0uMjI3LjAyM2MtLjMzIDAtLjQ3Ni0uMTMzLS40NzYtLjQ3di0uOTg3aC42MDhhLjA3LjA3IDAgMCAwIC4wNy0uMDY5di0uNTI3YS4wNy4wNyAwIDAgMC0uMDctLjA2OWgtLjYwOHYtLjcwMWEuMDcuMDcgMCAwIDAtLjA2OS0uMDd6bS04LjM5Ni42NzZjLS41MTYgMC0uOTU1LjIzNi0xLjIwMS41OThjLS4wMi4wMy0uMDU1LjA5NS0uMTAyLjA5NWMtLjIyNi4wMDItLjI0LS4yNzYtLjI0Ny0uNTI0YS4wNy4wNyAwIDAgMC0uMDY5LS4wNjZsLS42NTMtLjAwNGEuMDcuMDcgMCAwIDAtLjA2OS4wN2MuMDE0LjYwNi4xMjYgMS4wMTguODYgMS4xODFjLjA0LjAxLjA2OC4wNDUuMDY4LjA4N3YxLjM2YzAgLjAzNy4wMy4wNjguMDY5LjA2OGguNjM0YS4wNy4wNyAwIDAgMCAuMDY5LS4wN1YxMi40N2MwLS4zMTIuMjIxLS42NjcuNjQtLjY2N2MuNCAwIC42NDIuMzU1LjY0Mi42Njd2MS40MDRjMCAuMDM4LjAzLjA2OS4wNjkuMDY5aC42MzRhLjA3LjA3IDAgMCAwIC4wNjktLjA3di0xLjUwOGMwLS43Mi0uNjE2LTEuMjg3LTEuNDEzLTEuMjg3em0zLjIwNy4wMzNjLS44NTEgMC0xLjQ3Mi42MjYtMS40NzIgMS40NDZjMCAuODc2LjY1IDEuNDMxIDEuNDgzIDEuNDQ3Yy42NTUuMDEyIDEuMDktLjM2MyAxLjE5NC0uNDk0YS4wNy4wNyAwIDAgMC0uMDE1LS4wOTdsLS40MzUtLjM0Yy0uMDQ3LS4wNDctLjA4NC0uMDIxLS4xMTIuMDAxYy0uMDcuMDU3LS4yMDMuMjItLjYyNi4yMzdjLS4zNy4wMTUtLjctLjIwNS0uNzQ1LS41NzZoMi4wM2EuMDcuMDcgMCAwIDAgLjA2OS0uMDY1Yy4wMDYtLjA4Mi4wMDYtLjE0Mi4wMDYtLjE5NmMwLS44OTctLjY0NC0xLjM2My0xLjM3Ny0xLjM2M20xMS42NTIgMGMtLjgxMiAwLTEuNDcyLjYzNy0xLjQ3MiAxLjQ0NmMwIC44MS42NiAxLjQ0NyAxLjQ3MiAxLjQ0N3MxLjQ3Mi0uNjM4IDEuNDcyLTEuNDQ3cy0uNjYtMS40NDYtMS40NzItMS40NDZtMy4yMjkgMGMtLjgxMiAwLTEuNDcyLjYzNy0xLjQ3MiAxLjQ0NmMwIC44MS42NiAxLjQ0NyAxLjQ3MiAxLjQ0N3MxLjQ3Mi0uNjM4IDEuNDcyLTEuNDQ3cy0uNjYtMS40NDYtMS40NzItMS40NDZtMy4zMTQuMDI4YS43NDUuNzQ1IDAgMCAwLS42OTUuNDc2di0uMzc0YS4wNy4wNyAwIDAgMC0uMDY5LS4wNjloLS42MjhhLjA3LjA3IDAgMCAwLS4wNy4wN3YyLjYzMmEuMDcuMDcgMCAwIDAgLjA3LjA2OWguNjI4YS4wNy4wNyAwIDAgMCAuMDctLjA3di0xLjI1NWMwLS40NTQuMjQtLjczNy42MDQtLjczN2MuMDkyIDAgLjE3NS4wMTMuMjYuMDM1QS4wNy4wNyAwIDAgMCAyNCAxMS44NXYtLjYyNGEuMDcuMDcgMCAwIDAtLjA1Ni0uMDY4YTEgMSAwIDAgMC0uMjAxLS4wMm0tMTYuNjY2LjAzM2EuMDY5LjA2OSAwIDAgMC0uMDU4LjEwOGwuODggMS4zMDVMNyAxMy44MzJhLjA3LjA3IDAgMCAwIC4wNTYuMTFoLjc0NWEuMDcuMDcgMCAwIDAgLjA1Ni0uMDNsLjU2NC0uNzlsLjU2My43OWEuMDcuMDcgMCAwIDAgLjA1Ni4wM2guNzRhLjA2OS4wNjkgMCAwIDAgLjA1Ny0uMTFsLS44OTktMS4yNDhsLjg4LTEuMzA1YS4wNjkuMDY5IDAgMCAwLS4wNTgtLjEwOGgtLjczOGEuMDcuMDcgMCAwIDAtLjA1OC4wM2wtLjU0OC44MThsLS41NDktLjgxN2EuMDcuMDcgMCAwIDAtLjA1Ny0uMDN6bS0xLjU1Mi41NjVjLjI4NiAwIC41NjYuMTU1LjYzMy40ODJoLTEuMzFjLjA3My0uMzM4LjM5Mi0uNDgyLjY3Ny0uNDgybTguNDEyLjA2N2MuNDIgMCAuNzA1LjMyMS43MDUuNzUzYzAgLjQzMy0uMjg1Ljc1NC0uNzA1Ljc1NHMtLjcwNS0uMzIxLS43MDUtLjc1NGMwLS40MzIuMjg1LS43NTMuNzA1LS43NTNtMy4yNjMuMDE2Yy40MDMgMCAuNjk0LjMxLjY5NC43MzdzLS4yOTEuNzM3LS42OTQuNzM3cy0uNy0uMzEtLjctLjczN2MwLS40MjYuMjk3LS43MzcuNy0uNzM3bTMuMjI5IDBjLjQwMyAwIC42OTQuMzEuNjk0LjczN3MtLjI5MS43MzctLjY5NC43MzdzLS43LS4zMS0uNy0uNzM3YzAtLjQyNi4yOTctLjczNy43LS43MzciLz48L3N2Zz4=", "Product School": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFgAAABqCAYAAAA4J5aSAAAFNElEQVR4Xu2dz5XURhCHCx4BOAS48x52BEAEmDMH7AgMEWBHAEQAjgCIAIjAdgReX3yFEHifVjX0akejHk399GdU33mfRvNNqbq6utV74+6T/03Ab2b2THBdJZ/M7A8zu4j8kFuRF2t5YWa/C66r5hcze2BmP5nZ16gPuxl1oYK1RW7JbTP7OdKJQvAPkTc4A0gOQyE4KUjBYlKwmBQsJgWLScFiUrCYFCwmBYtJwWJSsJhowWvvQ4QTLTi0EzUT9yM/N1Lwj2ZNL3jt0BMO+x43ihUN+rj3RtqhxceNnROsbPw9svn+2czeIsMF/2XWRGAkrAq8N7P/Ii8qgKBSpDaWoB6yZMTFo+Xy6z+MXt8SwhNIkEUO0jzRD8jB0XIhfPFQDAHBPUfTCFZA7lobpLNwVILDVmXXjkpw0pKCxaRgMSlYTAoWk4LFpGAxKVhMChaTgsWkYDEp+DuRrcodKVgr+GsK/k7ozvaWFJyCp2Psgu8hMoLFEXyROfgS8q9ibTIFtyj2dDTrkhnBlzwSpPpmP0gKvtwLodh4khHcopALKbglbKNfB7ZObT5F8Ia9Yga32zS49Rysit7dzqYtC+bQEEX0wp+eLrYqGLGqQ0PYNtbk3y3n4HfBW1VLrmwi3GIEk3cV02Jnlx62GMHq84TYZ7xLD1sT/FSYd51rm7hVKUKyvnUCyG1eShFyLXo9ghWbpVXlzxhIC2q5XppdO3ONl2AUgpcQwdzDS7NmtqYGsXt/RJVg5ShdA/3dN8KJRJfXfW9UkYNDjxJsmStFeNR+nFAu/l71/epEsEJw6Pu+ldB2JCVM/eP+euj+iGBycHQeJpKmShOkAyKW2dnUckkNV+reLl6mKaJYsc5V4mKRq/6sfeBssJ/hgv+pfAyPQbHOxZNB2fWljdo5xDq8Kjz45PvxtvQvKcYj4csjZPAmKuHx/7fyb9U8rx27PIJVr76u+ajbPpgO91YNfTl47LkIQ9DUXsKkIwoGtcG8W+IRzGOsiGLknksU04Y8+ruUzR5O6VBwDlGM3FFT7lLwwXruBHzkXyuj5UJXsKIeBh6tOUuqsTCgjYpcp9sPvrLcEcwcM61ToBQ7akDbR1ewsm9KqlAuNkbh5w1Vl2KH6Are25UPhP4EDZml0pwUNdRfOIauYFAcDlRCTqNXuyQoU0kJ4Sdl7RPMr6ioifdJXsIkhO/Lf38JSQld9gkGZixqiOQpG+NdZFFb0ieYwU5VF5eQk+doN7L7Rha1NYKnyMUOXTIkq3Y6lvgg9ri2G3YqfREM3IzksLYeqDlpRyp2nHvpFVoh1HBIMDCyRvVzayCaqZWjVoQRy5rZnYlS3jWGBKvOdByCAZBoHiuap8/FKidPgwwJBsoX5RT6EKXomkVUz7GkglnFOuUBzYegXuX416lXbWsghREAjBdTVD5HUfsvJ/kSREX0GbunwGToQ/uETTlOHEWtYCAfU95QUs0N9zFlhTOamhxc4oPH3Kin8mEcKxgYPCjfkgrGCAYqC3XX7SwYKxiYeR3c+Jac/iot6YKmiWotb/WcEsEOA054o/pciBAMRDCRPNeMb7FECQaKfaa2WWEURAp2qDDoXmVeDhjk+kAukjdfyikiuIRSDtGrmNYqUAv2AZDeATXz5tLGFIIdamaiuXp3+DkwpeByEKRu3kR+nkOwpw3Pz9TOi+3nnspcgh1yMrUzk5S1/Q+6KuYWXIr2iD6rwXApgkt8MCRPr768W6Jgh9UTyjsqD/L0Kku8Y9bk5sLzNLDrJ/qFSSnfAJcf2SNXXcQfAAAAAElFTkSuQmCC"};
+// Company logos: add files for the rest under logos/ in the repo (e.g. logos/skyscanner.svg) and they appear automatically
+const LOGOFILE={'Skyscanner':'logos/skyscanner.svg','Sierra':'logos/sierra.svg','The Economist':'logos/the-economist.svg','Navan':'logos/navan.svg'};
+document.getElementById('speakers').innerHTML=SPK.map(([n,r])=>{const co=r.split(', ').slice(1).join(', ');const src=LOGOS[co]||LOGOFILE[co];const tile=src?`<img src="${src}" alt="${co}" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'lt',textContent:'${co}'}))">`:`<span class="lt">${co}</span>`;return `<div class="spk"><div class="av">${tile}</div><div><div class="nm">${n}</div><div class="rl">${r}</div></div></div>`}).join('');
 
 // Navigation and scaling
 const slides=[...document.querySelectorAll('.slide')];
